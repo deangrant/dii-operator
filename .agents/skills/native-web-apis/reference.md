@@ -2,11 +2,11 @@
 
 ## Replacements already in this repo
 
-| Need | Use | Do not use |
-| --- | --- | --- |
-| SHA-256 hex / Base64 | `utils/hash/generate.ts` (`crypto.subtle`) | `crypto-js` |
-| File download | `utils/download/blob.ts` | `file-saver` |
-| UTF-8 bytes | `TextEncoder` | Buffer / iconv |
+| Need                 | Use                                        | Do not use     |
+| -------------------- | ------------------------------------------ | -------------- |
+| SHA-256 hex / Base64 | `utils/hash/generate.ts` (`crypto.subtle`) | `crypto-js`    |
+| File download        | `utils/download/blob.ts`                   | `file-saver`   |
+| UTF-8 bytes          | `TextEncoder`                              | Buffer / iconv |
 
 ## Digest → hex / Base64 sketch
 

@@ -1,5 +1,5 @@
-const PHONE_CLEAN_REGEX = /[\s\-()]/g;
-const E164_LIKE_REGEX = /^\+?[1-9][0-9]{6,14}$/;
+const PHONE_CLEAN_REGEX = /[\s\-()]/gu;
+const E164_LIKE_REGEX = /^\+?[1-9][0-9]{6,14}$/u;
 
 /**
  * Returns whether a phone string matches a permissive E.164-like pattern.

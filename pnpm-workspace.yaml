@@ -16,15 +16,15 @@ blockExoticSubdeps: true
 # Shared dependency versions referenced by packages via `catalog:`.
 catalog:
   "@biomejs/biome": 2.6.8
-  '@emotion/react': 11.14.0
-  '@emotion/styled': 11.14.1
+  "@emotion/react": 11.14.0
+  "@emotion/styled": 11.14.1
   "@fontsource/sora": 5.3.0
-  '@mui/icons-material': 9.5.0
-  '@mui/material': 9.5.0
-  '@types/node': 26.6.6
-  '@types/react': 19.3.0
-  '@types/react-dom': 19.3.0
-  '@vitejs/plugin-react': 6.3.0
+  "@mui/icons-material": 9.5.0
+  "@mui/material": 9.5.0
+  "@types/node": 26.6.6
+  "@types/react": 19.3.0
+  "@types/react-dom": 19.3.0
+  "@vitejs/plugin-react": 6.3.0
   react: 19.3.1
   react-doctor: 0.9.23
   react-dom: 19.3.1
@@ -61,11 +61,10 @@ overrides:
   "eslint>minimatch": 11.0.10 # CVE-2026-141514, fixed in 11.0.10.
   "react-dom>react:peer": "*" # Dependabot React bumps under strictPeerDependencies.
 
-
 # Workspace package locations; globs matching directories that contain a
 # package.json.
 packages:
-  - 'apps/*'
+  - "apps/*"
 
 # Enforces exact dependency versioning across all workspace packages.
 saveExact: true

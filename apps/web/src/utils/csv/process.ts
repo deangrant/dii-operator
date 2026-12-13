@@ -3,7 +3,7 @@ import { normalizeEmail, validateEmail } from "@/utils/email/normalize";
 import { generateSha256Pair } from "@/utils/hash/generate";
 import { normalizePhone } from "@/utils/phone/normalize";
 
-const PHONE_CANDIDATE_REGEX = /^[+\d\s\-()]+$/;
+const PHONE_CANDIDATE_REGEX = /^[+\d\s\-()]+$/u;
 
 /**
  * Classifies a cell as email, phone, or unknown for batch processing.
