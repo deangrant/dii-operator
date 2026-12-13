@@ -60,8 +60,8 @@ The app does **not** invent a default country code such as `+1`.
 
 ## Requirements
 
-- Node.js 22 or later
-- pnpm 12.5.1 (use Corepack)
+- Node.js 24.22.1+ or 26.12.1+
+- pnpm 12.22.0 (use Corepack)
 
 ## Install and run
 
@@ -69,7 +69,7 @@ The app does **not** invent a default country code such as `+1`.
 git clone https://github.com/deangrant/dii-operator.git
 cd dii-operator
 corepack enable
-corepack prepare pnpm@12.5.1 --activate
+corepack prepare pnpm@12.22.0 --activate
 pnpm install
 pnpm dev
 ```
