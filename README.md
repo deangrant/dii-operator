@@ -10,12 +10,12 @@ serves the build under `/dii-operator/`.
 
 ## What it does
 
-| Section | Path | Purpose |
-| ------- | ---- | ------- |
-| Overview | `/` | Product summary |
-| Email | `/email` | Normalize and hash one email address |
-| Phone | `/phone` | Normalize and hash one phone number |
-| Batch | `/csv` | Normalize and hash a CSV column (up to 10,000 rows) |
+| Section  | Path     | Purpose                                             |
+| -------- | -------- | --------------------------------------------------- |
+| Overview | `/`      | Product summary                                     |
+| Email    | `/email` | Normalize and hash one email address                |
+| Phone    | `/phone` | Normalize and hash one phone number                 |
+| Batch    | `/csv`   | Normalize and hash a CSV column (up to 10,000 rows) |
 
 For each accepted value the UI shows:
 
@@ -53,10 +53,10 @@ The app does **not** invent a default country code such as `+1`.
 
 ### Hash outputs
 
-| Form | Meaning |
-| ---- | ------- |
-| Hex | Lowercase hexadecimal encoding of the 32-byte SHA-256 digest |
-| Base64 | Standard Base64 encoding of the same 32 bytes |
+| Form   | Meaning                                                      |
+| ------ | ------------------------------------------------------------ |
+| Hex    | Lowercase hexadecimal encoding of the 32-byte SHA-256 digest |
+| Base64 | Standard Base64 encoding of the same 32 bytes                |
 
 ## Requirements
 
@@ -79,11 +79,11 @@ The app uses basename `/dii-operator` to match GitHub Pages.
 
 Root scripts forward to `apps/web`:
 
-| Script | Action |
-| ------ | ------ |
-| `pnpm dev` | Vite development server |
+| Script       | Action                                           |
+| ------------ | ------------------------------------------------ |
+| `pnpm dev`   | Vite development server                          |
 | `pnpm build` | Typecheck and production build → `apps/web/dist` |
-| `pnpm start` | Preview the production build |
+| `pnpm start` | Preview the production build                     |
 
 ## Usage
 

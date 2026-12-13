@@ -78,23 +78,23 @@ flowchart TD
 
 Application source lives under [`apps/web/src`](../../apps/web/src).
 
-| Area | Role |
-| ---- | ---- |
-| `index.tsx` | Theme provider, CssBaseline, Sora font imports, React root |
-| `app.tsx` | `BrowserRouter` with basename `/dii-operator` |
-| `routes/app-routes.tsx` | Nested routes under `MainLayout` |
-| `pages/` | Overview, Email, Phone, Batch screens |
-| `hooks/` | Email and phone process state machines |
-| `utils/email` | Email validate and normalize |
-| `utils/phone` | Phone validate and normalize |
-| `utils/hash` | Async SHA-256 hex and Base64 digests |
-| `utils/csv` | Batch classify, normalize, hash |
-| `utils/download` | Native blob download helper |
-| `components/core` | Leaf UI (for example `CopyButton`) |
-| `components/patterns` | Composed UI (for example `ResultDisplay`) |
-| `components/layouts` | App chrome (`MainLayout`) |
-| `types/` | Shared TypeScript contracts |
-| `styles/theme.ts` | MUI dark navy theme |
+| Area                    | Role                                                       |
+| ----------------------- | ---------------------------------------------------------- |
+| `index.tsx`             | Theme provider, CssBaseline, Sora font imports, React root |
+| `app.tsx`               | `BrowserRouter` with basename `/dii-operator`              |
+| `routes/app-routes.tsx` | Nested routes under `MainLayout`                           |
+| `pages/`                | Overview, Email, Phone, Batch screens                      |
+| `hooks/`                | Email and phone process state machines                     |
+| `utils/email`           | Email validate and normalize                               |
+| `utils/phone`           | Phone validate and normalize                               |
+| `utils/hash`            | Async SHA-256 hex and Base64 digests                       |
+| `utils/csv`             | Batch classify, normalize, hash                            |
+| `utils/download`        | Native blob download helper                                |
+| `components/core`       | Leaf UI (for example `CopyButton`)                         |
+| `components/patterns`   | Composed UI (for example `ResultDisplay`)                  |
+| `components/layouts`    | App chrome (`MainLayout`)                                  |
+| `types/`                | Shared TypeScript contracts                                |
+| `styles/theme.ts`       | MUI dark navy theme                                        |
 
 ```mermaid
 flowchart TB
@@ -118,13 +118,13 @@ flowchart TB
 [`app.tsx`](../../apps/web/src/app.tsx) sets `BrowserRouter` basename to `/dii-operator`.
 [`app-routes.tsx`](../../apps/web/src/routes/app-routes.tsx) nests section routes in `MainLayout`:
 
-| Path | Page |
-| ---- | ---- |
-| `/` | Overview |
+| Path     | Page             |
+| -------- | ---------------- |
+| `/`      | Overview         |
 | `/email` | Email normalizer |
 | `/phone` | Phone normalizer |
-| `/csv` | Batch normalizer |
-| `*` | Redirect to `/` |
+| `/csv`   | Batch normalizer |
+| `*`      | Redirect to `/`  |
 
 Vite `base` is `/dii-operator/`.
 The Vite config copies `dist/index.html` to `dist/404.html` so GitHub Pages can serve deep links.
@@ -162,13 +162,13 @@ Quality gates (lint workflow):
 
 Extend the product in these places:
 
-| Change | Where |
-| ------ | ----- |
-| New section page | `pages/<Name>/`, register in `routes/app-routes.tsx`, add nav in `MainLayout` |
-| Normalize / hash rules | `utils/email`, `utils/phone`, `utils/hash` (keep Web Crypto) |
-| Batch limits or export shape | `utils/csv/process.ts`, Batch page download handler |
-| Visual tokens | `styles/theme.ts` (MUI palette / typography / overrides) |
-| Shared leaf UI | `components/core` or `components/patterns` |
+| Change                       | Where                                                                         |
+| ---------------------------- | ----------------------------------------------------------------------------- |
+| New section page             | `pages/<Name>/`, register in `routes/app-routes.tsx`, add nav in `MainLayout` |
+| Normalize / hash rules       | `utils/email`, `utils/phone`, `utils/hash` (keep Web Crypto)                  |
+| Batch limits or export shape | `utils/csv/process.ts`, Batch page download handler                           |
+| Visual tokens                | `styles/theme.ts` (MUI palette / typography / overrides)                      |
+| Shared leaf UI               | `components/core` or `components/patterns`                                    |
 
 Do not add a server API for hashing unless the product posture changes on purpose.
 
