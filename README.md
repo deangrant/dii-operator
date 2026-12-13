@@ -60,7 +60,7 @@ The app does **not** invent a default country code such as `+1`.
 
 ## Requirements
 
-- Node.js 22 or later
+- Node.js 24.22.1+ or 26.12.1+
 - pnpm 12.22.0 (use Corepack)
 
 ## Install and run
